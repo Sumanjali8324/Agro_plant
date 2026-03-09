@@ -1,0 +1,16 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Inter',sans-serif; background:#f4f7f5; color:#222; padding-bottom: 50px; }
+.navbar { display:flex; justify-content:space-between; align-items:center; padding:20px 60px; background:white; box-shadow:0 2px 8px rgba(0,0,0,0.05); }
+.logo { font-size:22px; font-weight:700; color:#1b5e20; }
+.logo span { color:#4caf50; }
+.scan-btn { background:#2e7d32; color:white; padding:10px 20px; border:none; border-radius:25px; cursor:pointer; }
+.hero { text-align:center; margin-top:60px; padding:0 20px; }
+.badge { display:inline-block; background:#e8f5e9; color:#2e7d32; padding:8px 16px; border-radius:25px; font-size:14px; margin-bottom:20px; }
+.hero h1 { font-size:40px; margin-bottom:15px; color:#0b2e13; }
+.upload-section { margin-top:40px; text-align:center; }
+.upload-box { display:block; max-width:600px; margin:auto; padding:60px; background:white; border-radius:20px; border:2px dashed #d6ddd6; cursor:pointer; }
+.detect-btn { margin-top:20px; padding:15px 40px; border:none; border-radius:30px; background:#2e7d32; color:white; font-weight:600; cursor:pointer; }
+.detect-btn:disabled { background:#ccc; cursor:not-allowed; }
+.result { max-width:600px; margin:30px auto; background:white; padding:30px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+.hidden { display:none; }
+#loading { text-align:center; margin-top:20px; font-weight:600; color:#2e7d32; }

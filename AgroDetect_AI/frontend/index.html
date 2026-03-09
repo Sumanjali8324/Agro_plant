@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroDetect AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🌿 AgroDetect <span>AI</span></div>
+        <div class="nav-actions">
+            <button class="scan-btn" onclick="location.reload()">New Scan</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="badge">✨ AI-Powered Diagnostics</div>
+        <h1>Identify plant diseases <br> instantly with AI</h1>
+        <p>Upload a photo of a plant leaf for instant detection and treatment advice.</p>
+    </section>
+
+    <section class="upload-section">
+        <input type="file" id="imageInput" accept="image/*" hidden>
+        <label for="imageInput" class="upload-box" id="dropZone">
+            <div id="placeholder">
+                <div class="upload-icon">⬆</div>
+                <h3>Click to upload leaf image</h3>
+                <span>JPG, PNG (MAX 5MB)</span>
+            </div>
+            <img id="previewImage" class="hidden" style="max-width: 100%; max-height: 300px; border-radius: 12px;">
+        </label>
+        <button id="detectBtn" class="detect-btn" disabled>Detect Disease</button>
+    </section>
+
+    <div id="loading" class="hidden">Analyzing leaf health...</div>
+
+    <div id="resultSection" class="result hidden">
+        <h2 id="diseaseName"></h2>
+        <p id="confidenceScore" style="color: #2e7d32; font-weight: bold;"></p>
+        <div id="treatmentText" style="white-space: pre-line; margin-top: 15px; line-height: 1.6;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
